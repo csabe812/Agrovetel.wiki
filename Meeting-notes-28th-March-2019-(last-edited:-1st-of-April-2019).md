@@ -1,10 +1,12 @@
 tables:  
-`User (id, fullname, eMail, password, phoneNumber, countyId)`  
-`Role(id, rolename)`  
+`Users(id, fullname, eMail, password, phoneNumber, countyId)`  
+`Roles(id, rolename)`  
 `Ads(id, title, price, description, timestamp, sellOrSearch, yearOfManufact, hp, categoryId, manufacturerId, userId)`  
-`Category(id, categoryname)`  
+`Categories(id, categoryname)`  
 `Manufacturer(id, manufacturerName)`  
 `Counties(id, countyname)`
+
+`note: Entity name should be singular, table name should be plural`
 
 Role:
 * GLOBAL_ADMIN
