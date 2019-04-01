@@ -1,8 +1,8 @@
 tables:  
-`User (id, fullname, e-mail, password)`  
-`Item (id, name, price, description)`  
-`Role(id, rolename)`
- Ads(id, title, timestamp)
+`User (id, fullname, eMail, password, phoneNumber, city)`  
+`Role(id, rolename)`  
+`Ads(id, title, price, description, timestamp, sellOrSearch, categoryId)`  
+`Category(id, categoryname)`
 
 Template:  
 [Bootstarp ecommerce](http://bootstrap-ecommerce.com/ui-ecommerce/starter-page-listing.html#)
