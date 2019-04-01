@@ -1,8 +1,9 @@
 tables:  
 `User (id, fullname, eMail, password, phoneNumber, city)`  
 `Role(id, rolename)`  
-`Ads(id, title, price, description, timestamp, sellOrSearch, categoryId)`  
-`Category(id, categoryname)`
+`Ads(id, title, price, description, timestamp, sellOrSearch, yearOfManufact, categoryId, manufacturerId)`  
+`Category(id, categoryname)`  
+`Manufacturer(id, manufacturerName)`  
 
 Role:
 * GLOBAL_ADMIN
