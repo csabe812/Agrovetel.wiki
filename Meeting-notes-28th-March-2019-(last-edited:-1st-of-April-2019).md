@@ -1,7 +1,7 @@
 tables:  
 `User (id, fullname, eMail, password, phoneNumber, countyId)`  
 `Role(id, rolename)`  
-`Ads(id, title, price, description, timestamp, sellOrSearch, yearOfManufact, categoryId, manufacturerId, userId)`  
+`Ads(id, title, price, description, timestamp, sellOrSearch, yearOfManufact, hp, categoryId, manufacturerId, userId)`  
 `Category(id, categoryname)`  
 `Manufacturer(id, manufacturerName)`  
 `Counties(id, countyname)`
