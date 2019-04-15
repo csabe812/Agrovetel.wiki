@@ -1,8 +1,8 @@
 # When should we release v0.0.1
 
 ## What should work:
-- [ ] Login
-- [ ] Logout
+- [X] Login
+- [X] Logout
 - [ ] Sign up
 - [ ] Admin site (role: ADMIN) (create-read-update-delete(rather deactivate): user, ad, manufacturer, county, category)
 - [ ] Logged-in user (role: LOGGED_IN_USER): (create-read-update-delete(rather deactivate): own ad)
