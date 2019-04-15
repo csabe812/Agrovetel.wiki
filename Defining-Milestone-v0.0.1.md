@@ -4,7 +4,7 @@
 - [X] Login
 - [X] Logout
 - [ ] Sign up
-- [ ] Admin site (role: ADMIN) (create-read-update-delete(rather deactivate): user, ad, manufacturer, county, category)
+- [ ] Admin site (role: ADMIN) (create-read-update-delete(rather deactivate): user, ad, manufacturer, ~~county~~, category)
 - [ ] Logged-in user (role: LOGGED_IN_USER): (create-read-update-delete(rather deactivate): own ad)
 - [ ] All role (ADMIN, LOGGED_IN_USER, NOT_LOGGED_IN_USER, GLOBAL_ADMIN): read all ads
 
